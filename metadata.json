@@ -1,0 +1,6 @@
+{
+  "name": "C CodeMaster: 100-Step Interactive C Programming Platform",
+  "description": "Comprehensive C programming mastery app with a built-in browser C compiler, 100 step-by-step theory & practical lessons, interactive memory visualizer, quizzes, and AI tutor diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
